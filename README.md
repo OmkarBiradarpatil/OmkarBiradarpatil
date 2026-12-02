@@ -60,6 +60,12 @@ I'm a CSE student who enjoys turning ideas into practical software. I work acros
 | AI / GenAI | LLM API integration, Prompt Engineering, RAG, AI assistants |
 | Tools & Platforms | Git, GitHub, Docker, Vercel, Cloudinary, Clerk, Razorpay |
 
+## 🌸 Contribution City
+
+<div align="center">
+  <img src="./assets/contribution-city.svg" width="100%" alt="OmkarBiradarpatil anime-inspired GitHub contribution city" />
+</div>
+
 ## 📊 GitHub Overview
 
 <div align="center">
